@@ -9,3 +9,7 @@
 
 ## Sample Diagnostic Output (`cell_checker.py`)
 ![8S Lithium Pack Module Voltages](module_voltages.png)
+- **Day 4 (Nov 29, 2026):** Built `BMS_csv_analyzer.py` & `bms_discharge_log.csv` — automated multi-timestamp CSV discharge log parser, `>50mV` imbalance detector, DC Internal Resistance (DCIR) estimator, and multi-cell discharge curve plotter.
+
+## Multi-Cell Discharge Curve & Fault Isolation (`BMS_csv_analyzer.py`)
+![8S Lithium Pack Multi-Cell Discharge Curve](discharge_curve.png)
